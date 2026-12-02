@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #eef3f9; margin: 0; color: #1f2d3d; }
+a { color: #0b5cab; }
+
+/* ---------- login / register ---------- */
+.auth-box { width: 420px; max-width: 92%; margin: 70px auto; background: #fff; padding: 32px 38px;
+            border-radius: 12px; box-shadow: 0 6px 22px rgba(15, 60, 110, .15); }
+.auth-box h2 { color: #0b3d75; margin-top: 0; }
+.auth-box label { display: block; margin: 16px 0 6px; font-weight: 600; font-size: 14px; }
+.auth-box input { width: 100%; padding: 11px 12px; border: 1px solid #c9d4e2; border-radius: 6px; font-size: 15px; }
+.auth-box button { margin: 22px 0 14px; padding: 11px 26px; background: #0b3d75; color: #fff; border: 0;
+                   border-radius: 6px; font-size: 15px; cursor: pointer; }
+.auth-box button:hover { background: #0a2f5a; }
+
+/* ---------- app layout ---------- */
+.container { max-width: 1180px; margin: 28px auto; background: #fff; padding: 26px 32px 34px;
+             border-radius: 12px; box-shadow: 0 6px 22px rgba(15, 60, 110, .12); }
+.topbar { display: flex; justify-content: space-between; align-items: center; }
+.topbar h1 { color: #0b3d75; font-size: 26px; margin: 0; }
+.userbox { font-size: 13px; }
+.menu { margin: 18px 0 6px; padding-bottom: 10px; border-bottom: 1px solid #dde5ef; }
+.menu a { display: inline-block; padding: 7px 15px; margin-right: 6px; border-radius: 5px; text-decoration: none; color: #0b3d75; font-size: 14px; }
+.menu a.active { background: #0b3d75; color: #fff; }
+.hint { color: #6b7c93; font-size: 14px; }
+
+.btn, button.btn { display: inline-block; background: #0b3d75; color: #fff; padding: 9px 18px; border-radius: 6px;
+                   text-decoration: none; border: 0; font-size: 14px; margin: 14px 0; cursor: pointer; }
+.btn.secondary { background: #8795a8; margin-left: 8px; }
+
+/* ---------- messages ---------- */
+.msg { padding: 10px 14px; border-radius: 6px; font-size: 14px; margin: 14px 0 0; }
+.msg.error   { background: #fdecea; color: #b42318; border: 1px solid #f5c2bd; }
+.msg.success { background: #e7f6ec; color: #1a7f37; border: 1px solid #b7e1c4; }
+
+/* ---------- table ---------- */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { background: #0b3d75; color: #fff; text-align: left; padding: 10px 12px; }
+td { padding: 9px 12px; border-bottom: 1px solid #e6ecf4; }
+tr:nth-child(even) td { background: #f6f9fd; }
+td.actions form { display: inline; }
+.linkbtn { background: none; border: 0; color: #0b5cab; text-decoration: underline; cursor: pointer; font-size: 14px; padding: 0; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.s-available   { background: #e7f6ec; color: #1a7f37; }
+.s-occupied    { background: #fdecea; color: #b42318; }
+.s-undermaintenance { background: #fff1d6; color: #9a6700; }
+
+/* ---------- dashboard cards ---------- */
+.cards { margin-top: 18px; overflow: hidden; }
+.card { float: left; width: 23.5%; margin: 0 2% 16px 0; padding: 18px 20px; border-radius: 8px; border-left: 4px solid; }
+.card:nth-child(4n) { margin-right: 0; }
+.card a { text-decoration: none; color: inherit; display: block; }
+.card .num { font-size: 28px; font-weight: 700; }
+.card .label { font-size: 13px; color: #55657a; margin-top: 4px; }
+.card-blue   { background: #e8f0fe; border-color: #2563eb; } .card-blue .num   { color: #2563eb; }
+.card-teal   { background: #e3f6f5; border-color: #0d9488; } .card-teal .num   { color: #0d9488; }
+.card-indigo { background: #ebecfd; border-color: #4f46e5; } .card-indigo .num { color: #4f46e5; }
+.card-green  { background: #e5f7ec; border-color: #16a34a; } .card-green .num  { color: #16a34a; }
+.card-purple { background: #f1eafc; border-color: #7c3aed; } .card-purple .num { color: #7c3aed; }
+.card-amber  { background: #fdf3e0; border-color: #d97706; } .card-amber .num  { color: #d97706; }
+.card-orange { background: #fdeee4; border-color: #ea580c; } .card-orange .num { color: #ea580c; }
+.card-red    { background: #fdeaea; border-color: #dc2626; } .card-red .num    { color: #dc2626; }
+
+/* ---------- flight form ---------- */
+.formgrid { margin-top: 20px; overflow: hidden; }
+.formgrid > div { float: left; width: 48%; height: 72px; margin: 0 4% 18px 0; }
+.formgrid > div:nth-child(2n) { margin-right: 0; }
+.formgrid label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+.formgrid input, .formgrid select { width: 100%; height: 40px; padding: 8px 12px; border: 1px solid #c9d4e2; border-radius: 6px; font-size: 14px; background: #fff; }
+.formgrid > div.formbtns { float: none; clear: both; width: 100%; height: auto; margin: 0; }
+.formbtns button { background: #0b3d75; color: #fff; border: 0; padding: 11px 26px; border-radius: 6px; font-size: 15px; cursor: pointer; }
